@@ -101,7 +101,8 @@ Proses Exploratory Data Analysis (EDA) dilakukan untuk memahami karakteristik da
 
 Analisis distribusi target dilakukan untuk mengetahui sebaran jumlah data pada setiap kategori kualitas (*quality*) dalam dataset Wine Quality. Visualisasi ini bertujuan untuk melihat apakah data memiliki distribusi yang seimbang atau terdapat kelas yang mendominasi, sehingga dapat menjadi pertimbangan pada tahap pemodelan machine learning.
 
-![Distribusi Target Quality](images/Distribusi Target Quality.png)
+![Distribusi Target Quality](Images/Distribusi_target_quality.png)
+
 **Gambar 4.1** Distribusi Target Quality.
 
 Berdasarkan grafik distribusi target, terlihat bahwa nilai **quality 5** merupakan kelas yang memiliki jumlah data paling banyak, diikuti oleh **quality 6**. Kedua kelas tersebut mendominasi sebagian besar data pada dataset Wine Quality.
@@ -113,7 +114,8 @@ Distribusi target seperti ini perlu diperhatikan pada tahap pemodelan, karena mo
 Analisis ini dilakukan untuk mengetahui hubungan antara **Volatile Acidity** dengan **Quality** pada dataset Wine Quality. *Volatile Acidity* merupakan kadar asam yang mudah menguap pada wine. Nilai yang terlalu tinggi dapat menyebabkan aroma dan cita rasa wine menjadi kurang baik, sehingga diduga memiliki pengaruh terhadap kualitas wine.
 Visualisasi dilakukan menggunakan **boxplot** untuk memperlihatkan distribusi nilai *Volatile Acidity* pada setiap kategori kualitas wine. Selain itu, boxplot juga membantu mengidentifikasi penyebaran data, nilai median, rentang data, dan keberadaan *outlier* pada masing-masing kelas.
 
-![Distribusi Volatile Acidity Berdasarkan Quality](images/volatile_acidity_quality.png)
+![Distribusi Volatile Acidity Berdasarkan Quality](Images/volatile_acidity_quality.png)
+
 **Gambar 4.2** Distribusi *Volatile Acidity* Berdasarkan *Quality*.
 
 Berdasarkan Gambar 4.2, terlihat bahwa terdapat kecenderungan penurunan nilai **Volatile Acidity** seiring dengan meningkatnya nilai **Quality**. Wine dengan kualitas rendah (quality 3 dan 4) memiliki median *Volatile Acidity* yang relatif lebih tinggi dibandingkan wine dengan kualitas yang lebih baik.
@@ -126,7 +128,8 @@ Berdasarkan hasil analisis tersebut, dapat disimpulkan bahwa fitur **Volatile Ac
 Analisis distribusi fitur numerik dilakukan untuk memahami pola penyebaran data pada setiap atribut dalam dataset Wine Quality. Visualisasi distribusi membantu mengidentifikasi bentuk distribusi data, rentang nilai, tingkat kemencengan (*skewness*), serta kemungkinan adanya nilai ekstrem (*outlier*). Informasi ini sangat penting sebagai dasar dalam menentukan teknik preprocessing yang akan diterapkan sebelum proses pemodelan machine learning.
 Pada laporan ini ditampilkan distribusi salah satu fitur numerik, yaitu **Fixed Acidity**, menggunakan histogram yang dilengkapi dengan kurva kepadatan (*Kernel Density Estimation/KDE*).
 
-![Distribusi Fixed Acidity](images/distribusi_fixed_acidity.png)
+![Distribusi Fixed Acidity](Images/distribusi_fixed_acidity.png)
+
 **Gambar 4.3** Distribusi Fitur Numerik (*Fixed Acidity*).
 
 Berdasarkan Gambar 4.3, terlihat bahwa distribusi nilai **Fixed Acidity** sebagian besar berada pada rentang **6 hingga 9**, dengan puncak distribusi berada di sekitar nilai **7 hingga 8**. Hal ini menunjukkan bahwa sebagian besar sampel wine memiliki tingkat keasaman tetap pada rentang tersebut.
@@ -138,7 +141,8 @@ Selain itu, histogram juga menunjukkan bahwa tidak terdapat lonjakan nilai yang 
 Analisis korelasi dilakukan untuk mengetahui hubungan antar fitur numerik pada dataset Wine Quality. Hubungan tersebut diukur menggunakan **koefisien korelasi Pearson** yang memiliki rentang nilai antara **-1 hingga 1**. Nilai yang mendekati **1** menunjukkan hubungan positif yang kuat, nilai yang mendekati **-1** menunjukkan hubungan negatif yang kuat, sedangkan nilai yang mendekati **0** menunjukkan hubungan yang lemah atau tidak terdapat hubungan yang signifikan.
 Visualisasi korelasi ditampilkan dalam bentuk **heatmap** sehingga hubungan antar variabel dapat diamati dengan lebih mudah melalui perbedaan warna dan nilai koefisien korelasi.
 
-![Heatmap Korelasi Fitur Numerik](images/heatmap_korelasi.png)
+![Heatmap Korelasi Fitur Numerik](Images/heatmap_korelasi.png)
+
 **Gambar 4.4** Heatmap Korelasi Antar Fitur Numerik.
 
 Berdasarkan Gambar 4.4, terlihat bahwa sebagian besar fitur memiliki tingkat korelasi yang rendah hingga sedang terhadap variabel **Quality**. Hal ini menunjukkan bahwa kualitas wine dipengaruhi oleh kombinasi beberapa karakteristik kimia, bukan hanya oleh satu atribut saja.
@@ -170,7 +174,8 @@ Tahap evaluasi model dilakukan untuk mengukur performa model machine learning da
 
 Analisis **Feature Importance** bertujuan untuk mengidentifikasi fitur-fitur yang memiliki pengaruh paling besar terhadap proses prediksi kualitas wine. Informasi ini membantu memahami bagaimana model mengambil keputusan serta mengetahui atribut mana yang paling berkontribusi dalam menentukan kualitas wine.
 
-![Feature Importance](images/feature_importance.png)
+![Feature Importance](Images/feature_importance.png)
+
 **Gambar 6.1** Visualisasi Feature Importance.
 
 Berdasarkan Gambar 6.1, Random Forest menunjukkan tingkat pengaruh setiap fitur terhadap prediksi kualitas wine. Semakin panjang batang pada diagram, semakin besar kontribusi fitur tersebut dalam menentukan hasil prediksi.
